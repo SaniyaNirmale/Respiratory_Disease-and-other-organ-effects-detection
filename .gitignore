@@ -7,14 +7,10 @@ env/
 .venv/
 .env
 
-# Data and outputs
+
 Dataset/
 data/
 outputs/
-*.csv
 *.pt
 *.pth
 *.h5
-
-# Jupyter
-.ipynb_checkpoints/
